@@ -12,4 +12,5 @@ from vi\
 
 from cdm\
 $chmod u+x 3-printNumber.py \
-$./3-printNumber.py
+$./3-printNumber.py \
+$2020 is the year of the rat
