@@ -4,13 +4,13 @@
 from cmd $vi shellScript
 
 esc i
-#!/bin/bash
-python3 $PYFILE //execute the file stored in PYFILE variable
+`#!/bin/bash
+python3 $PYFILE //execute the file stored in PYFILE variable`
 esc :wq (Save the script)
 
 from cmd $vi main.py
-#!/usr/bin/python3  
-print(hello)
+`#!/usr/bin/python3  
+print(hello)`
 
 from cmd 
 $export PYFILE=main.py
