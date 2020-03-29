@@ -4,6 +4,6 @@ from cmd \
 $vi 2-print.py
 
 from vi
-`#!/usr/bin/python3
-print('"scape special characters')`
+`#!/usr/bin/python3`
+`print('"scape special characters')`
 
