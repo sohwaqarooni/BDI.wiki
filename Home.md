@@ -3,16 +3,16 @@
 
 from cmd $vi shellScript
 
-esc i
+esc i\
 `#!/bin/bash
-python3 $PYFILE //execute the file stored in PYFILE variable`
+python3 $PYFILE //execute the file stored in PYFILE variable`\
 esc :wq (Save the script)
-
-from cmd $vi main.py
+\
+from cmd $vi main.py\
 `#!/usr/bin/python3  
-print(hello)`
+print(hello)`\
 
-from cmd 
-$export PYFILE=main.py
-$./shellScript
+from cmd \
+$export PYFILE=main.py\
+$./shellScript\
 hello
