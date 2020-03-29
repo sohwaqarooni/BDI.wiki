@@ -1,7 +1,8 @@
 ##  Hello world python
 ### 0. Run a python script from bash
 
-from cmd $vi shellScript
+from cmd \
+$vi shellScript
 
 esc i\
 `#!/bin/bash
